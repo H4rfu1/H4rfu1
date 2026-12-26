@@ -1,17 +1,18 @@
 # Halo semua! 👋
-![](https://visitor-badge.glitch.me/badge?page_id=H4rfu1.H4rfu1)
 
-Perkenalkan nama saya **Moh. Fahrul Hafidh**. 😄
+![Profile Views](https://komarev.com/ghpvc/?username=H4rfu1&color=blueviolet&style=flat-square)
 
-🔭 Saya seorang intern **Web Developer** di [Tokolabs](https://www.tokolabs.com/).
+Perkenalkan, nama saya **Moh. Fahrul Hafidh**. 😄
 
-👯 Saya bertanggung jawab pada pembuatan aplikasi terbaru salah satu anak perusahaannya : [Touta](https://touta.co.id).
+💼 Saat ini saya bekerja sebagai **Software / Web Developer** di **instansi pemerintahan**.
 
-🤔 Jika kamu tertarik untuk berkenalan denganku, silakan hubungi akun [Linkedin](https://www.linkedin.com/in/moh-fahrul-hafidh-2192751b2/)ku ya.
+🔭 Berfokus pada pengembangan aplikasi web & API untuk layanan publik.
+
+🤝 Jika tertarik berdiskusi atau berkenalan, silakan hubungi saya melalui [LinkedIn](https://www.linkedin.com/in/moh-fahrul-hafidh-2192751b2/).
 
 <p align="left">
-<a href="https://github.com/h4rfu1">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=h4rfu1&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=h4rfu1&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://github.com/H4rfu1">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=h4rfu1&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=h4rfu1&layout=compact&langs_count=8&theme=algolia" alt="Top Languages" />
+  </a>
 </p>
